@@ -1,7 +1,7 @@
-<table>
-<tr><td width="19%"></td><td width="38%"><img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/header-1.jpg" width="100%" alt="" /></td><td></td></tr>
-<tr><td width="32%"></td><td width="38%"><img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/header-2.jpg" width="100%" alt="" /></td><td></td></tr>
-<tr><td width="50%"></td><td width="38%"><img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/header-3.jpg" width="100%" alt="" /></td></tr>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr><td width="19%" style="border:0"></td><td width="38%" style="border:0"><img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/header-1.png" width="100%" alt="" /></td><td style="border:0"></td></tr>
+<tr><td width="32%" style="border:0"></td><td width="38%" style="border:0"><img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/header-2.png" width="100%" alt="" /></td><td style="border:0"></td></tr>
+<tr><td width="50%" style="border:0"></td><td width="38%" style="border:0"><img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/header-3.png" width="100%" alt="" /></td></tr>
 </table>
 
 <div align="center">
