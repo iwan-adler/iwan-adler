@@ -2,15 +2,15 @@
 
 <img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/aura-banner.svg" width="100%" alt="Hey, I'm Iwa" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C77DFF&center=true&vCenter=true&width=800&lines=Learning+by+building.;Exploring+beyond+the+obvious.;Engineering+from+first+principles." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=800&lines=Learning+by+building.;Exploring+beyond+the+obvious.;Engineering+from+first+principles." alt="Typing SVG" /></a>
 
 🎓 **Integrated M.Tech CSE (AI & ML) Student** &nbsp;|&nbsp; ✨ **Student Developer** &nbsp;|&nbsp; 🔮 **Curious Builder**
 
-<img src="https://komarev.com/ghpvc/?username=iwan-adler&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=iwan-adler&color=blue&style=for-the-badge&label=PROFILE+VIEWS" />
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=600&lines=%3E+whoami;%3E+building+agents;%3E+reading+kernel+source;%3E+designing+a+GPU" alt="terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=7DD3FC&center=true&vCenter=true&width=600&lines=%3E+whoami;%3E+building+agents;%3E+reading+kernel+source;%3E+designing+a+GPU" alt="terminal" />
 
 </div>
 
@@ -241,7 +241,7 @@ I'm always interested in learning, collaborating, exchanging ideas, and building
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-iwan--adler-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iwan-adler)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-C77DFF?style=for-the-badge&logo=vercel&logoColor=white)](https://iwan-adler.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-3B82F6?style=for-the-badge&logo=vercel&logoColor=white)](https://iwan-adler.vercel.app/)
 
 <br>
 

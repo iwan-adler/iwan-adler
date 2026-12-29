@@ -1,16 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
   <defs>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#C77DFF"/>
-      <stop offset="1" stop-color="#00F7FF"/>
+      <stop offset="0" stop-color="#1E3A8A"/>
+      <stop offset="0.25" stop-color="#2563EB"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="0.75" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#BAE6FD"/>
     </linearGradient>
     <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#C77DFF" stop-opacity="0.25"/>
-      <stop offset="1" stop-color="#C77DFF" stop-opacity="0"/>
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <rect x="0" y="0" width="1000" height="440" rx="20" fill="#0b0716"/>
+  <rect x="0" y="0" width="1000" height="440" rx="20" fill="#0A1628"/>
   <circle cx="850" cy="110" r="240" fill="url(#glow)">
     <animate attributeName="r" values="220;250;220" dur="6s" repeatCount="indefinite"/>
   </circle>
@@ -18,52 +21,52 @@
 
   <circle cx="34" cy="28" r="6" fill="#ff5f87"/>
   <circle cx="56" cy="28" r="6" fill="#ffd166"/>
-  <circle cx="78" cy="28" r="6" fill="#00F7FF"/>
-  <text x="500" y="34" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="16" fill="#8f83b5">~/currently-exploring</text>
-  <line x1="0" y1="50" x2="1000" y2="50" stroke="#C77DFF" stroke-opacity="0.25"/>
+  <circle cx="78" cy="28" r="6" fill="#7DD3FC"/>
+  <text x="500" y="34" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="16" fill="#7C8DB5">~/currently-exploring</text>
+  <line x1="0" y1="50" x2="1000" y2="50" stroke="#3B82F6" stroke-opacity="0.25"/>
 
   <g>
-    <text x="40" y="100" font-family="Consolas, Courier New, monospace" font-size="20" fill="#00F7FF">$ ls -la ./interests</text>
+    <text x="40" y="100" font-family="Consolas, Courier New, monospace" font-size="20" fill="#7DD3FC">$ ls -la ./interests</text>
     <animate attributeName="opacity" from="0" to="1" begin="0s" dur="0.5s" fill="freeze"/>
   </g>
 
   <g opacity="0">
-    <circle cx="48" cy="140" r="5" fill="#C77DFF"/>
-    <text x="70" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#e0d7ff">Building AI systems and personal intelligent agents.</text>
+    <circle cx="48" cy="140" r="5" fill="#3B82F6"/>
+    <text x="70" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#DBEAFE">Building AI systems and personal intelligent agents.</text>
     <animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.5s" fill="freeze"/>
   </g>
   <g opacity="0">
-    <circle cx="48" cy="180" r="5" fill="#C77DFF"/>
-    <text x="70" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#e0d7ff">Understanding neural networks through mathematical and practical implementations.</text>
+    <circle cx="48" cy="180" r="5" fill="#3B82F6"/>
+    <text x="70" y="186" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#DBEAFE">Understanding neural networks through mathematical and practical implementations.</text>
     <animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.5s" fill="freeze"/>
   </g>
   <g opacity="0">
-    <circle cx="48" cy="220" r="5" fill="#00F7FF"/>
-    <text x="70" y="226" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#e0d7ff">Exploring GPU architecture and parallel computing.</text>
+    <circle cx="48" cy="220" r="5" fill="#7DD3FC"/>
+    <text x="70" y="226" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#DBEAFE">Exploring GPU architecture and parallel computing.</text>
     <animate attributeName="opacity" from="0" to="1" begin="1.8s" dur="0.5s" fill="freeze"/>
   </g>
   <g opacity="0">
-    <circle cx="48" cy="260" r="5" fill="#00F7FF"/>
-    <text x="70" y="266" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#e0d7ff">Learning how processors, instruction sets, and operating systems work internally.</text>
+    <circle cx="48" cy="260" r="5" fill="#7DD3FC"/>
+    <text x="70" y="266" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#DBEAFE">Learning how processors, instruction sets, and operating systems work internally.</text>
     <animate attributeName="opacity" from="0" to="1" begin="2.4s" dur="0.5s" fill="freeze"/>
   </g>
   <g opacity="0">
-    <circle cx="48" cy="300" r="5" fill="#C77DFF"/>
-    <text x="70" y="306" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#e0d7ff">Experimenting with distributed systems and cloud infrastructure.</text>
+    <circle cx="48" cy="300" r="5" fill="#3B82F6"/>
+    <text x="70" y="306" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#DBEAFE">Experimenting with distributed systems and cloud infrastructure.</text>
     <animate attributeName="opacity" from="0" to="1" begin="3.0s" dur="0.5s" fill="freeze"/>
   </g>
   <g opacity="0">
-    <circle cx="48" cy="340" r="5" fill="#00F7FF"/>
-    <text x="70" y="346" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#e0d7ff">Exploring IoT and the intersection of software and hardware.</text>
+    <circle cx="48" cy="340" r="5" fill="#7DD3FC"/>
+    <text x="70" y="346" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#DBEAFE">Exploring IoT and the intersection of software and hardware.</text>
     <animate attributeName="opacity" from="0" to="1" begin="3.6s" dur="0.5s" fill="freeze"/>
   </g>
   <g opacity="0">
-    <circle cx="48" cy="380" r="5" fill="#C77DFF"/>
-    <text x="70" y="386" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#e0d7ff">Designing projects that combine engineering, creativity, and real-world applications.</text>
+    <circle cx="48" cy="380" r="5" fill="#3B82F6"/>
+    <text x="70" y="386" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#DBEAFE">Designing projects that combine engineering, creativity, and real-world applications.</text>
     <animate attributeName="opacity" from="0" to="1" begin="4.2s" dur="0.5s" fill="freeze"/>
   </g>
 
-  <text x="40" y="420" font-family="Consolas, Courier New, monospace" font-size="18" fill="#00F7FF">$ <tspan>_</tspan>
+  <text x="40" y="420" font-family="Consolas, Courier New, monospace" font-size="18" fill="#7DD3FC">$ <tspan>_</tspan>
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </text>
 </svg>

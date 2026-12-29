@@ -1,20 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b0716"/>
-      <stop offset="1" stop-color="#0f2027"/>
+      <stop offset="0" stop-color="#0A1628"/>
+      <stop offset="1" stop-color="#0C1F3A"/>
     </linearGradient>
     <radialGradient id="glowP" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#C77DFF" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#C77DFF" stop-opacity="0"/>
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowC" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#00F7FF" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#00F7FF" stop-opacity="0"/>
+      <stop offset="0" stop-color="#7DD3FC" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7DD3FC" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#C77DFF"/>
-      <stop offset="1" stop-color="#00F7FF"/>
+      <stop offset="0" stop-color="#1E3A8A"/>
+      <stop offset="0.25" stop-color="#2563EB"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="0.75" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#BAE6FD"/>
     </linearGradient>
   </defs>
 
@@ -31,11 +34,11 @@
     <animate attributeName="cy" values="80;60;80" dur="4s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.2;1;0.2" dur="4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="420" cy="230" r="2" fill="#C77DFF">
+  <circle cx="420" cy="230" r="2" fill="#3B82F6">
     <animate attributeName="cy" values="230;205;230" dur="5s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.3;1;0.3" dur="5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="780" cy="60" r="2" fill="#00F7FF">
+  <circle cx="780" cy="60" r="2" fill="#7DD3FC">
     <animate attributeName="cy" values="60;40;60" dur="3.5s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.5s" repeatCount="indefinite"/>
   </circle>
@@ -43,16 +46,16 @@
     <animate attributeName="cy" values="250;225;250" dur="6s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.3;1;0.3" dur="6s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1100" cy="180" r="2" fill="#C77DFF">
+  <circle cx="1100" cy="180" r="2" fill="#3B82F6">
     <animate attributeName="cy" values="180;160;180" dur="4.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="150" cy="260" r="2" fill="#00F7FF">
+  <circle cx="150" cy="260" r="2" fill="#7DD3FC">
     <animate attributeName="cy" values="260;240;260" dur="5.5s" repeatCount="indefinite"/>
   </circle>
 
   <text x="600" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="88" font-weight="700" fill="url(#title)">Hey, I'm Iwa</text>
-  <text x="600" y="200" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#e0d7ff">Integrated M.Tech CSE (AI &amp; ML) · SRM University-AP</text>
-  <text x="600" y="240" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="18" fill="#00F7FF">&gt; learning by building<tspan>_</tspan>
+  <text x="600" y="200" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#DBEAFE">Integrated M.Tech CSE (AI &amp; ML) · SRM University-AP</text>
+  <text x="600" y="240" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="18" fill="#7DD3FC">&gt; learning by building<tspan>_</tspan>
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </text>
 
