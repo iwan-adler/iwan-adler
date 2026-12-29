@@ -194,13 +194,11 @@ A cinematic, surreal mystery game developed in Unity, featuring an interactive e
 
 ## 🔭 Currently Exploring
 
-- 🤖 Building AI systems and personal intelligent agents.
-- 🧮 Understanding neural networks through mathematical and practical implementations.
-- 🧩 Exploring GPU architecture and parallel computing.
-- 🔧 Learning how processors, instruction sets, and operating systems work internally.
-- ☁️ Experimenting with distributed systems and cloud infrastructure.
-- 📡 Exploring IoT and the intersection of software and hardware.
-- 🎨 Designing projects that combine engineering, creativity, and real-world applications.
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/aura-status.svg" width="90%" alt="Currently exploring: AI agents, neural networks, GPU architecture, how processors and operating systems work, distributed systems" />
+
+</div>
 
 <br>
 
