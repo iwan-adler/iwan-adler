@@ -32,16 +32,11 @@ My interests span **Artificial Intelligence, Machine Learning, Systems Programmi
 
 <br>
 
-## 💫 About Me
+<div align="center">
 
-- 🎓 Pursuing Integrated M.Tech in Computer Science & Engineering (AI & ML) at **SRM University-AP**.
-- 🧠 Interested in Artificial Intelligence, Machine Learning, Neural Networks, and intelligent systems.
-- 🤖 Exploring AI agents, LLM applications, local inference, and AI automation.
-- ⚙️ Fascinated by computer architecture, operating systems, CPUs, GPUs, and low-level programming.
-- 🔬 Interested in implementing algorithms and systems **from scratch** rather than relying entirely on existing frameworks.
-- 🌐 Exploring distributed computing, cloud infrastructure, IoT, and emerging technologies.
-- 🎮 Enjoy building interactive experiences, experimental applications, and creative technology projects.
-- 🚀 Interested in research-oriented engineering, interdisciplinary innovation, and solving real-world problems.
+<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/aura-about.svg" width="100%" alt="About me: M.Tech CSE (AI and ML) at SRM University-AP; interested in AI, machine learning, neural networks; exploring AI agents and LLM applications; fascinated by computer architecture and low-level programming; implementing algorithms from scratch; exploring distributed computing and IoT; building interactive and creative projects; research-oriented engineering" />
+
+</div>
 
 <br>
 
