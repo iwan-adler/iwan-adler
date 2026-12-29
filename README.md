@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Iwa!&fontSize=70&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" />
+<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/aura-banner.svg" width="100%" alt="Hey, I'm Iwa" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C77DFF&center=true&vCenter=true&width=800&lines=Learning+by+building.;Exploring+beyond+the+obvious.;Engineering+from+first+principles." alt="Typing SVG" /></a>
 
@@ -256,6 +256,6 @@ I'm always interested in learning, collaborating, exchanging ideas, and building
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
+<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/aura-footer.svg" width="100%" alt="Let's build something extraordinary" />
 
 </div>
