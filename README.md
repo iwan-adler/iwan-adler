@@ -8,6 +8,10 @@
 
 <img src="https://komarev.com/ghpvc/?username=iwan-adler&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" />
 
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=600&lines=%3E+whoami;%3E+building+agents;%3E+reading+kernel+source;%3E+designing+a+GPU" alt="terminal" />
+
 </div>
 
 <br>
@@ -103,6 +107,8 @@ My interests span **Artificial Intelligence, Machine Learning, Systems Programmi
 
 <br>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=6" width="100%" />
+
 ## 🛠️ Technologies & Tools
 
 <div align="center">
@@ -126,6 +132,8 @@ My interests span **Artificial Intelligence, Machine Learning, Systems Programmi
 </div>
 
 <br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=6" width="100%" />
 
 ## 🚀 Featured Projects
 
@@ -181,6 +189,8 @@ A cinematic, surreal mystery game developed in Unity, featuring an interactive e
 </table>
 
 <br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=6" width="100%" />
 
 ## 🔭 Currently Exploring
 
