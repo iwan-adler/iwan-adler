@@ -2,8 +2,6 @@
 
 <img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/aura-banner.svg" width="100%" alt="Hey, I'm Iwa" />
 
-<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/avatar.webp" width="180" alt="Iwa" style="border-radius: 50%; border: 3px solid #3B82F6;" />
-
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=60A5FA&center=true&vCenter=true&width=800&lines=Learning+by+building.;Exploring+beyond+the+obvious.;Engineering+from+first+principles." alt="Typing SVG" /></a>
 
 🎓 **Integrated M.Tech CSE (AI & ML) Student** &nbsp;|&nbsp; ✨ **Student Developer** &nbsp;|&nbsp; 🔮 **Curious Builder**
@@ -241,8 +239,6 @@ Either way, every repository represents another opportunity to learn something n
 I'm always interested in learning, collaborating, exchanging ideas, and building interesting things with other curious people.
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/character.png" height="260" alt="Iwa, portfolio character" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-iwan--adler-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iwan-adler)
 
