@@ -1,61 +1,141 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/aura-banner.svg" width="100%" alt="Hey, I'm Iwa" />
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=60A5FA&center=true&vCenter=true&width=800&lines=Learning+by+building.;Exploring+beyond+the+obvious.;Engineering+from+first+principles." alt="Learning by building. Exploring beyond the obvious. Engineering from first principles." />
-
-</div>
-
-<br>
-
 <table>
-<tr>
-<td width="30%" valign="top">
+<tr><td width="19%"></td><td width="38%"><img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/header-1.jpg" width="100%" alt="" /></td><td></td></tr>
+<tr><td width="32%"></td><td width="38%"><img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/header-2.jpg" width="100%" alt="" /></td><td></td></tr>
+<tr><td width="50%"></td><td width="38%"><img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/header-3.jpg" width="100%" alt="" /></td></tr>
+</table>
 
 <div align="center">
 
-### Iwa
-**@iwan-adler**
+<h2>Hey, I'm Iwa!</h2>
 
-🎓 Integrated M.Tech CSE (AI & ML)<br>
-SRM University-AP
-
-<br>
-
-<a href="https://github.com/iwan-adler"><img src="https://img.shields.io/badge/GitHub-iwan--adler-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<b>Student Developer · Curious Builder</b>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=iwan-adler&color=2563EB&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=800&lines=Learning+by+building.;Exploring+beyond+the+obvious.;Engineering+from+first+principles." alt="Learning by building. Exploring beyond the obvious. Engineering from first principles." />
+
+<br><br>
+
+<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/art-marble.svg" width="100%" alt="" />
 
 </div>
-
-<br>
-
-<div align="center">
-
-**Student Developer** · **Curious Builder**
-
-<br>
-
-*Learning by building. Exploring beyond the obvious. Engineering from first principles.* ⚡
-
-</div>
-
-</td>
-<td valign="top">
-
-<p>I’m a Computer Science student interested in understanding how technology works — from the mathematics behind machine learning to the architecture of processors and the systems that power modern computing.</p>
-
-<p>I enjoy taking ideas beyond the surface, experimenting with different technologies, and building projects that help me understand concepts through actual implementation.</p>
-
-<p>My interests span <b>Artificial Intelligence, Machine Learning, Systems Programming, Computer Architecture, Distributed Computing, and Human-Centered Software.</b></p>
 
 <h3 align="center">💫 About Me</h3>
 
+<table>
+<tr>
+<td width="60%" valign="top">
+
+I’m a Computer Science student interested in understanding how technology works — from the mathematics behind machine learning to the architecture of processors and the systems that power modern computing.
+
+I enjoy taking ideas beyond the surface, experimenting with different technologies, and building projects that help me understand concepts through actual implementation.
+
+My interests span **Artificial Intelligence, Machine Learning, Systems Programming, Computer Architecture, Distributed Computing, and Human-Centered Software.**
+
+</td>
+<td width="38%" valign="top">
+
+<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/about-art.jpg" width="100%" alt="" />
+
+</td>
+</tr>
+</table>
+
 <img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/aura-about.svg" width="100%" alt="About me" />
+
+<h3 align="center">🤝 Connect</h3>
+
+<div align="center">
+
+I'm always interested in learning, collaborating, exchanging ideas, and building interesting things with other curious people.
+
+<br><br>
+
+<a href="https://github.com/iwan-adler"><img src="https://img.shields.io/badge/GitHub-iwan--adler-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+</div>
+
+<h3 align="center">💻 Tech Stack</h3>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,rust,js,html,css,pytorch,tensorflow,pandas,numpy,jupyter,react,nodejs,flask,django,fastapi,postgres,mongodb,git,github,linux,vscode" alt="Tech stack" />
+
+</div>
+
+<h3 align="center">📊 GitHub Statistics</h3>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=iwan-adler&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iwan-adler&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages" />
+
+<br>
+
+<img src="https://streak-stats.demolab.com?user=iwan-adler&theme=tokyonight&hide_border=true" width="80%" alt="GitHub streak" />
+
+<h3>🧩 Commit Activity</h3>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=iwan-adler&theme=github-compact&hide_border=true" width="100%" alt="Commit activity" />
+
+</div>
+
+<h3 align="center">🚀 Featured Projects</h3>
+
+<p align="center"><i>A collection of experiments, engineering projects, and things I've been building.</i></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🧠 AI & Machine Learning**
+
+**[Personal AI Agent — Koda](https://github.com/iwan-adler/personal-ai-agent)**
+A personal AI assistant designed around permission-based automation, controlled tool execution, local model support, and safety-oriented architecture.
+
+**[Neural Network From Scratch](https://github.com/iwan-adler/neural-net-from-scratch)**
+A neural network implementation using NumPy, exploring forward propagation, backpropagation, optimization algorithms, gradient checking, and deep learning fundamentals.
+
+**[Kiln — LLM Inference Engine](https://github.com/iwan-adler/kiln)**
+An experimental LLM inference engine implemented in Rust, exploring tokenization, transformer inference, quantization, and CPU optimization.
+
+</td>
+<td width="50%" valign="top">
+
+**⚙️ Systems & Computer Architecture**
+
+**[RISCBox](https://github.com/iwan-adler/riscbox)**
+A 64-bit RISC-V computer emulator built in Rust, capable of booting a real Linux kernel in a terminal and browser environment.
+
+**[Ferrite](https://github.com/iwan-adler/ferrite)**
+An experimental GPU architecture implemented in Verilog, exploring SIMT execution, warps, scheduling, memory operations, and parallel computation.
+
+**[Flock](https://github.com/iwan-adler/flock)**
+An experimental distributed machine learning system where multiple devices collaboratively train a neural network through peer-to-peer gradient exchange.
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+**🌍 Applications & Creative Engineering**
+
+**[Luna Echoes — NASA Space Apps](https://github.com/iwan-adler/NASA-SPACE-LUNARECHOES)**
+An educational exploration experience about NASA's abandoned lunar and Martian equipment, transforming scientific archives into interactive storytelling.
+
+**[Luna Space](https://github.com/iwan-adler/luna-space)**
+A collaborative digital workspace for hackathons, project management, opportunities, knowledge organization, and productivity.
+
+**[The 25th Hour](https://github.com/iwan-adler/the-25th-hour)**
+A cinematic, surreal mystery game developed in Unity, featuring an interactive environment and time-based storytelling.
+
+</td>
+</tr>
+</table>
+
+<h3 align="center">🔭 Currently Exploring</h3>
+
+<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/aura-status.svg" width="100%" alt="Currently exploring: AI agents, neural networks, GPU architecture, how processors and operating systems work, distributed systems" />
 
 <h3 align="center">🧠 Areas of Interest</h3>
 
@@ -122,136 +202,32 @@ SRM University-AP
 
 </details>
 
-<h3 align="center">🛠️ Technologies & Tools</h3>
-
-<div align="center">
-
-**Programming Languages**
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,rust,js,html,css" />
-
-**AI / ML & Scientific Computing**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,pandas,numpy,jupyter" />
-
-**Web Development**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,flask,django,fastapi" />
-
-**Tools & Platforms**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,git,github,linux,vscode" />
-
-</div>
-
-<h3 align="center">📊 GitHub Statistics</h3>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=iwan-adler&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iwan-adler&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-
-<img src="https://streak-stats.demolab.com?user=iwan-adler&theme=tokyonight&hide_border=true" width="70%" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iwan-adler&theme=github-compact&hide_border=true" width="90%" />
-
-</div>
-
-<h3 align="center">🚀 Featured Projects</h3>
-
-<p align="center"><i>A collection of experiments, engineering projects, and things I've been building.</i></p>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🧠 AI & Machine Learning**
-
-**[Personal AI Agent — Koda](https://github.com/iwan-adler/personal-ai-agent)**
-A personal AI assistant designed around permission-based automation, controlled tool execution, local model support, and safety-oriented architecture.
-
-**[Neural Network From Scratch](https://github.com/iwan-adler/neural-net-from-scratch)**
-A neural network implementation using NumPy, exploring forward propagation, backpropagation, optimization algorithms, gradient checking, and deep learning fundamentals.
-
-**[Kiln — LLM Inference Engine](https://github.com/iwan-adler/kiln)**
-An experimental LLM inference engine implemented in Rust, exploring tokenization, transformer inference, quantization, and CPU optimization.
-
-</td>
-<td width="50%" valign="top">
-
-**⚙️ Systems & Computer Architecture**
-
-**[RISCBox](https://github.com/iwan-adler/riscbox)**
-A 64-bit RISC-V computer emulator built in Rust, capable of booting a real Linux kernel in a terminal and browser environment.
-
-**[Ferrite](https://github.com/iwan-adler/ferrite)**
-An experimental GPU architecture implemented in Verilog, exploring SIMT execution, warps, scheduling, memory operations, and parallel computation.
-
-**[Flock](https://github.com/iwan-adler/flock)**
-An experimental distributed machine learning system where multiple devices collaboratively train a neural network through peer-to-peer gradient exchange.
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-**🌍 Applications & Creative Engineering**
-
-**[Luna Echoes — NASA Space Apps](https://github.com/iwan-adler/NASA-SPACE-LUNARECHOES)**
-An educational exploration experience about NASA's abandoned lunar and Martian equipment, transforming scientific archives into interactive storytelling.
-
-**[Luna Space](https://github.com/iwan-adler/luna-space)**
-A collaborative digital workspace for hackathons, project management, opportunities, knowledge organization, and productivity.
-
-**[The 25th Hour](https://github.com/iwan-adler/the-25th-hour)**
-A cinematic, surreal mystery game developed in Unity, featuring an interactive environment and time-based storytelling.
-
-</td>
-</tr>
-</table>
-
-<h3 align="center">🔭 Currently Exploring</h3>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/aura-status.svg" width="100%" alt="Currently exploring: AI agents, neural networks, GPU architecture, how processors and operating systems work, distributed systems" />
-
-</div>
-
 <h3 align="center">🎯 Long-Term Interests</h3>
 
 <p>I want to explore the deeper layers of computing, not just the applications built on top of them. Some areas I hope to investigate further:</p>
 
-<ul>
-<li>AI accelerator architecture and custom silicon.</li>
-<li>High-performance and distributed computing.</li>
-<li>Advanced machine learning systems.</li>
-<li>Computer architecture and hardware-software co-design.</li>
-<li>Research-oriented engineering and emerging technologies.</li>
-</ul>
-
-<h3 align="center">🌱 A Little More About My Approach</h3>
+- AI accelerator architecture and custom silicon.
+- High-performance and distributed computing.
+- Advanced machine learning systems.
+- Computer architecture and hardware-software co-design.
+- Research-oriented engineering and emerging technologies.
 
 <p>I don't want to limit myself to one particular area of computer science. I'm interested in understanding the connections between software, hardware, intelligence, and the systems that bring them together. Some projects might be practical applications. Others might be experiments built purely to understand an idea. Either way, every repository represents another opportunity to learn something new.</p>
 
-<h3 align="center">🌐 Let's Connect</h3>
-
-<p align="center">I'm always interested in learning, collaborating, exchanging ideas, and building interesting things with other curious people.</p>
+<h3 align="center">💭 Philosophy</h3>
 
 <div align="center">
 
-<a href="https://github.com/iwan-adler"><img src="https://img.shields.io/badge/GitHub-iwan--adler-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<blockquote><i>"The best way to understand a system is to build one."</i></blockquote>
 
-<br><br>
+<p>Learning by building. Exploring beyond the obvious. Engineering from first principles. ⚡</p>
 
-<i>"The best way to understand a system is to build one."</i>
+<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/profile-card-blend.png" width="90%" alt="" />
 
-<br><br>
+<br>
+
+<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/profile-footer-bg.png" width="100%" alt="" />
 
 <img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/aura-footer.svg" width="100%" alt="Let's build something extraordinary" />
 
 </div>
-
-</td>
-</tr>
-</table>
