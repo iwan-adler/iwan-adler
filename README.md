@@ -241,7 +241,6 @@ I'm always interested in learning, collaborating, exchanging ideas, and building
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-iwan--adler-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iwan-adler)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-3B82F6?style=for-the-badge&logo=vercel&logoColor=white)](https://iwan-adler.vercel.app/)
 
 <br>
 
