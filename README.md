@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/art-wave.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/iwan-adler/iwan-adler/main/assets/aura-banner.svg" width="100%" alt="Hey, I'm Iwa" />
 
 <div align="center">
 
